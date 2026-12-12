@@ -28,17 +28,16 @@ A microcontroller, a 3-axis accelerometer, an RGB LED, a push button and the pow
 ## Repository contents
 
 ```
-hardware/
+hardware/manufacturing/
   tiny-rgb-led-pcb_gerbers.zip   Gerbers + drill files, ready to upload to a fab
-  assembly/
-    bom.csv                      Bill of materials with LCSC part numbers
-    pick-and-place.csv           Component placement (CPL) for assembly
+  bom.csv                        Bill of materials with LCSC part numbers
+  pick-and-place.csv             Component placement (CPL) for assembly
 docs/images/                     Renders
 ```
 
 ## Ordering the board
 
-1. Upload `hardware/tiny-rgb-led-pcb_gerbers.zip` to JLCPCB (or any fab that accepts Gerber RS-274X).
+1. Upload `hardware/manufacturing/tiny-rgb-led-pcb_gerbers.zip` to JLCPCB (or any fab that accepts Gerber RS-274X).
 2. Set **4 layers**. The Gerbers are already panelised as a 1 × 2 panel with stamp holes (panel size 56 × 20 mm), so order it as one panel.
 3. For assembly, upload `bom.csv` and `pick-and-place.csv`. Every part carries an LCSC number.
 
