@@ -30,7 +30,6 @@ A microcontroller, a 3-axis accelerometer, an RGB LED, a push button and the pow
 ```
 hardware/
   tiny-rgb-led-pcb_gerbers.zip   Gerbers + drill files, ready to upload to a fab
-  gerbers/                       The same files, unzipped
   assembly/
     bom.csv                      Bill of materials with LCSC part numbers
     pick-and-place.csv           Component placement (CPL) for assembly
